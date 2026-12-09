@@ -95,25 +95,25 @@ Linked-data contexts for the provider's vocabulary.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Gate Io Domain Security](https://apis.io/security/gate-io/gate-io-domain-security/)
+- [Gate.io Domain Security](https://apis.io/security/gate-io/gate-io-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Gate Io Plans Pricing](https://apis.io/plans/gate-io/gate-io-plans-pricing/)
+- [Gate.io Plans Pricing](https://apis.io/plans/gate-io/gate-io-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Gate Io Rate Limits](https://apis.io/rate-limits/gate-io/gate-io-rate-limits/)
+- [Gate.io Rate Limits](https://apis.io/rate-limits/gate-io/gate-io-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Gate Io Finops](https://apis.io/finops/gate-io/gate-io-finops/)
+- [Gate.io Finops](https://apis.io/finops/gate-io/gate-io-finops/)
 
 ## Where to find this API
 
@@ -122,23 +122,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.gate.io/)
 - [Documentation](https://www.gate.com/docs/developers/apiv4/en/)
 - [Pricing](https://www.gate.com/fee)
-- [Blog](https://www.gate.io/blog/bloglist)
 - [Status](https://www.saashub.com/gate-io-status)
 
 ## API Evangelist rating
 
-**Kin Score 26.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 34.7 |
+| Discoverability | 78.6 |
+| Contract quality | 41.3 |
 | Contract governance | 0.0 |
-| Operational transparency | 44.7 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 13.6** — agent-aware
+**Agent readiness 13.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,8 +160,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.7** — Securities & Market Data
+**Regulatory alignment 10.2** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gate-io/](https://apis.io/providers/gate-io/).
 
